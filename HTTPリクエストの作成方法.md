@@ -1,6 +1,6 @@
 ### URL
   URLを扱う構造体  次のようにstring引数を指定することでURLインスタンスを作成できる。  
-    let url = URL(string: "URL名")
+``let url = URL(string: "URL名")
 
 ### URLRequest
 通信のリクエスト情報をカプセル化したクラス。HTTPリクエストのURLやヘッダー情報を管理する。  
