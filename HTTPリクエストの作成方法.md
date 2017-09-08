@@ -10,7 +10,7 @@
 ### HttpURLResponse
 HTTPレスポンスをカプセル化したクラス。  
 通信の成功可否（ステータスコード）などを管理する。通常、通信の戻り値として利用されるため、自分でインスタンスを生成することはない。
-
+	let urlResponse = urlResponse as? HTTPURLResponse
 ### URLSession
 通信タスクを管理するクラス。  
 サーバーと通信を行いたい場合、URLSessionクラスへ要求することで実現可能。特別な設定をしないのであれば次のようにsharedプロパティを介してインスタンスを取得すればよい。  
